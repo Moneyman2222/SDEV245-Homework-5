@@ -1,0 +1,17 @@
+<!--
+8.
+
+<script src="https://cdn.example.com/lib.js"></script>
+-->
+
+<!--The insecure External Script Loading leads to potential Supply Chain Attack vulnerabilites. 
+The code loads javascript from an external CDN with no verification or security controls.-->
+
+<script 
+    src="https://cdn.example.com/lib.js"
+    integrity="sha384-[hash-value]"
+    crossorigin="anonymous">
+</script>
+<meta http-equiv="Content-Security-Policy"
+    content="script-src 'self' https://trusted-cdn.com;">
+<script src="/js/lib.js"></script>
